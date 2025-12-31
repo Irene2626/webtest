@@ -24,3 +24,52 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* // Floating animation */
+/* @keyframes float-y {
+  0% {
+    transform: translateY(-10px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float-y 4s ease-in-out infinite;
+} */
+
+/* left right tween */
+/* .gpu-float {
+  will-change: transform;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+} */
+
+.perspective-3d {
+  perspective: 1000px;
+  perspective-origin: center;
+}
+
+.gpu-float {
+  transform-style: preserve-3d;
+  will-change: transform;
+  backface-visibility: visible;
+}
+
+/* .card-3d {
+  transform-style: preserve-3d;
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+}
+
+.back {
+  transform: rotateY(180deg);
+} */
