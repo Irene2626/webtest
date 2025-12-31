@@ -290,7 +290,7 @@ export default function HomePage() {
             ref={transitionTextRef}
             className="text-white text-9xl font-bold"
           >
-            this is a transition area
+            this is a transition section
           </div>
         </div>
       </section>
